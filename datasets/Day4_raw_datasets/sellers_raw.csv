@@ -1,0 +1,329 @@
+seller_id,seller_name,seller_type,joined_on,rating,seller_city
+115,New Era Wheels,Dealer,2022-03-24,3.6,Bengaluru
+286,Pooja Singh,INDIVIDUAL,2023-02-03,3.8,Delhi
+298,Prime Auto Hub,Dealer,2018-02-16,4.3,Pune
+16,Farah Nair,INDIVIDUAL,2020-05-07,4.2,Delhi
+83,Farah Iyer,Indiv.,2022-10-13,4.2,Delhi
+32,Kavya Singh,Individual,2019-05-14,3.9,Chennai
+251,Ravi Das,individual,2021-08-12,,Chennai
+57,Kavya Singh,Individual,2021-07-13,2.9,Pune
+113,Manoj Rao,Indiv.,2019-03-24,4.1,Bengaluru
+167,Suresh Reddy,INDIVIDUAL,2020-02-22,3.8,Bengaluru
+25,Arun Joshi,individual,2020-11-21,,Chennai
+309,SURESH NAIR,INDIVIDUAL,2022-07-11,3.5,Kolkata
+56,Vikram Menon,Individual,2023-07-27,99,Bengaluru
+80,City Motors,Dealer,2018-07-05,,Hyderabad
+317,Suresh Patel,Individual,2019-11-11,4.0,Chennai
+262,Neha Patel,individual,2023-07-29,4.2,Bengaluru
+187,Lakshmi Sharma,Individual,2022-02-12,,Delhi
+215,Star Two Wheelers,Dealer,2023-11-17,3.1,Chennai
+268,Royal Automobiles,Dealer,2020-12-01,4.5,Pune
+156,Star Bikes,DEALER,2021-12-24,2.7,Pune
+299,Pooja Das,Individual,2020-03-05,,Mumbai
+106,Prime Motors,Dealer,2022-08-28,3.2,Mumbai
+129,Rahul Das,Individual,2022-02-13,4.6,Hyderabad
+241,Farah Gupta,Indiv.,2018-09-30,4.3,Pune
+315,Imran Iyer,INDIVIDUAL,2021-05-03,3.9,Kolkata
+17,Ravi Joshi,INDIVIDUAL,2023-11-28,3.6,Pune
+284,Divya Menon,Individual,2022-03-31,4.7,Delhi
+253,Royal Wheels,Dealer,2018-06-11,3.6,Hyderabad
+85,SPEED WHEELS,Dealer,2022-07-01,4.5,Bengaluru
+277,Star Bikes,Dealer,2020-09-08,4.5,Pune
+150,Speed Automobiles,dealer,2018-03-11,3.9,Delhi
+76,Rahul Sharma,INDIVIDUAL,2020-03-31,3.9,Chennai
+225,Arun Menon,Individual,2022-06-24,4.1,Chennai
+164,Ajay Reddy,individual,2021-11-24,3.5,Delhi
+319,LAKSHMI TWO WHEELERS,dealer,2023-03-12,3.4,Bengaluru
+81,Speed Motors,Dealer,2020-02-18,4.7,Bengaluru
+104,Pooja Nair,Individual,2021-08-26,2.9,Pune
+283,Metro Wheels,DEALER,2023-08-12,3.6,Delhi
+249,Speed Auto Hub,Dealer,2021-05-05,4.6,Chennai
+158,Sneha Das,Indiv.,2022-03-26,5.0,Pune
+155,Suresh Menon,individual,2018-03-07,4.4,Mumbai
+74,Lakshmi Iyer,Indiv.,2020-03-11,3.7,Mumbai
+198,New Era Motors,Dealer,2023-12-10,4.8,Hyderabad
+143,Prime Two Wheelers,DEALER,2023-10-14,4.2,Kolkata
+62,Sanjay Singh,Individual,2023-12-30,3.4,Delhi
+234,Manoj Menon,Individual,2022-09-14,4.2,Pune
+244,Divya Nair,Individual,2023-07-25,4.8,Chennai
+67,Star Auto Hub,dealer,2019-01-24,3.9,Mumbai
+178,Lakshmi Auto Hub,Dealer,2021-09-01,3.7,Mumbai
+122,Arun Iyer,Individual,2020-04-19,,Delhi
+119,Star Motors,dealer,2023-07-23,4.3,Delhi
+11,Divya Reddy,individual,2018-06-19,4.5,Mumbai
+231,Star Auto Hub,Dealer,2023-09-17,4.3,Pune
+135,Royal Auto Hub,Dealer,2022-04-18,4.4,Mumbai
+75,Manoj Sharma,INDIVIDUAL,2021-12-16,4.1,Hyderabad
+247,Sneha Sharma,Individual,2022-02-15,3.2,Kolkata
+265,Arun Rao,Individual,2022-07-09,3.4,Delhi
+147,Prime Wheels,DEALER,2023-04-11,3.7,Delhi
+152,Ajay Joshi,individual,2021-01-11,3.9,Chennai
+188,Metro Automobiles,Dealer,2018-01-04,4.4,Bengaluru
+191,Lakshmi Auto Hub,DEALER,2022-02-23,4.5,Delhi
+204,Lakshmi Das,INDIVIDUAL,2020-03-24,4.4,Hyderabad
+60,Suresh Joshi,Individual,2019-09-03,3.9,Hyderabad
+199,Royal Wheels,Dealer,2022-01-14,3.8,Delhi
+39,Priya Joshi,Indiv.,2018-12-09,4.4,Mumbai
+218,Ajay Reddy,Individual,2021-02-16,3.8,Bengaluru
+223,Sanjay Joshi,Individual,2020-05-21,5.0,Chennai
+99,New Era Two Wheelers,Dealer,2020-06-09,4.1,Bengaluru
+6,Ajay Gupta,Indiv.,2019-05-15,3.4,Chennai
+15,Ravi Patel,Individual,2022-04-04,3.9,Chennai
+48,Star Auto Hub,Dealer,2019-10-23,2.8,Bengaluru
+47,Pooja Joshi,individual,2018-06-28,3.9,Pune
+85,Speed Wheels,Dealer,2022-07-01,4.6,Bengaluru
+116,Lakshmi Motors,Dealer,2021-03-21,3.9,Bengaluru
+31,Lakshmi Wheels,Dealer,2019-06-08,4.7,Bengaluru
+196,Sneha Iyer,INDIVIDUAL,2022-01-17,3.9,Kolkata
+137,Manoj Reddy,Individual,2023-12-05,2.8,Pune
+190,Sneha Patel,Individual,2018-11-23,4.4,Pune
+26,Farah Nair,INDIVIDUAL,2021-01-05,4.3,Delhi
+68,Manoj Iyer,Individual,2021-06-06,3.8,Kolkata
+123,Sanjay Khan,individual,2023-04-23,3.8,Pune
+66,Sneha Singh,individual,2022-08-29,4.2,Mumbai
+128,Neha Das,Individual,2020-10-21,4.3,Bengaluru
+272,Anita Sharma,Individual,2021-05-18,4.6,Hyderabad
+266,Ganesh Two Wheelers,DEALER,2021-08-19,4.8,Hyderabad
+242,Lakshmi Sharma,individual,2023-05-12,3.9,Mumbai
+131,Farah Iyer,INDIVIDUAL,2019-01-31,3.4,Kolkata
+69,Lakshmi Joshi,Indiv.,2022-06-18,3.4,Hyderabad
+208,Royal Wheels,DEALER,2018-07-14,3.8,Kolkata
+102,Prime Motors,dealer,2018-06-24,4.2,Delhi
+181,Lakshmi Menon,Individual,2022-06-03,4.0,Pune
+195,Priya Joshi,Individual,2023-09-24,3.4,Delhi
+267,Farah Gupta,individual,2021-06-23,4.5,Bengaluru
+59,Prime Bikes,dealer,2019-12-11,,Mumbai
+43,Ganesh Bikes,Dealer,2020-09-21,,Pune
+5,Neha Das,Indiv.,2019-11-02,4.9,Delhi
+41,Sneha Joshi,Individual,2022-02-20,3.5,Hyderabad
+163,Prime Auto Hub,DEALER,2021-04-11,3.6,Bengaluru
+103,Arun Gupta,Individual,2020-10-19,5.0,Hyderabad
+124,Sanjay Iyer,Individual,2018-02-16,4.9,Delhi
+232,Prime Bikes,Dealer,2018-07-05,4.3,Bengaluru
+78,Neha Reddy,Individual,2018-06-28,4.7,Pune
+292,Rahul Reddy,Individual,2022-10-04,4.2,Bengaluru
+240,Pooja Sharma,Individual,2022-07-11,3.3,Delhi
+71,Suresh Singh,Indiv.,2019-08-27,2.5,Chennai
+7,Pooja Rao,Individual,2022-07-25,3.3,Mumbai
+176,Ganesh Wheels,dealer,2022-04-25,3.3,Pune
+214,Arun Patel,Individual,2022-12-21,4.3,Kolkata
+180,Speed Two Wheelers,dealer,2021-02-28,3.8,Bengaluru
+144,Neha Menon,Individual,2023-11-18,3.7,Delhi
+110,Ajay Gupta,Individual,2022-07-01,4.1,Pune
+127,Suresh Das,individual,2023-01-14,3.6,Chennai
+160,Priya Nair,individual,2018-08-02,3.9,Pune
+141,Arun Reddy,Individual,2022-01-15,2.9,Pune
+38,Meera Iyer,Individual,2023-09-29,3.9,Delhi
+4,Kavya Rao,individual,2020-05-26,3.9,Chennai
+313,Neha Menon,Individual,2018-05-16,3.2,Pune
+84,Sri Sai Auto Hub,Dealer,2020-12-18,3.2,Bengaluru
+79,Speed Bikes,Dealer,2023-12-09,4.8,Hyderabad
+269,Sanjay Sharma,Individual,2019-03-12,,Mumbai
+279,Meera Iyer,Individual,2020-11-27,3.5,Kolkata
+285,Sneha Nair,Individual,2020-03-23,3.2,Pune
+296,Imran Das,individual,2023-11-16,4.9,Hyderabad
+65,Imran Singh,Individual,2020-05-27,4.0,Delhi
+246,Metro Bikes,Dealer,2021-03-22,,Delhi
+51,Sanjay Joshi,Individual,2023-01-18,,Mumbai
+24,Speed Auto Hub,Dealer,2023-07-25,3.2,Hyderabad
+319,Lakshmi Two Wheelers,dealer,2023-03-12,4.5,Bengaluru
+44,Pooja Khan,individual,2022-02-02,4.3,Pune
+197,Kavya Reddy,individual,2020-05-14,4.1,Delhi
+312,Suresh Iyer,individual,2022-06-15,4.5,Hyderabad
+206,Lakshmi Menon,Individual,2022-05-05,4.3,Chennai
+245,Star Automobiles,DEALER,2019-10-11,3.7,Delhi
+264,Ravi Khan,Individual,2022-06-19,3.3,Hyderabad
+200,Farah Rao,INDIVIDUAL,2019-08-06,4.9,Bengaluru
+46,Manoj Menon,Individual,2021-03-13,99,Delhi
+235,Manoj Gupta,Individual,2020-10-03,3.9,Hyderabad
+154,Metro Wheels,Dealer,2022-09-17,3.8,Pune
+169,Metro Two Wheelers,Dealer,2018-12-04,4.0,Pune
+299,POOJA DAS,Individual,2020-03-05,3.3,Mumbai
+22,Divya Patel,Individual,2022-12-07,3.9,Pune
+109,Anita Iyer,Individual,2019-09-22,5.0,Kolkata
+58,Sanjay Singh,Individual,2023-09-17,4.6,Mumbai
+261,Divya Patel,Individual,2018-11-07,,Chennai
+307,Ajay Menon,Individual,2021-05-17,4.4,Mumbai
+30,Ganesh Motors,Dealer,2023-06-12,4.6,Pune
+310,New Era Auto Hub,DEALER,2023-12-29,4.0,Mumbai
+95,Sanjay Das,INDIVIDUAL,2018-02-13,4.5,Delhi
+297,Star Wheels,Dealer,2018-11-25,4.3,Delhi
+212,Suresh Iyer,Individual,2021-02-14,4.0,Pune
+133,Pooja Das,Individual,2023-05-14,4.1,Bengaluru
+90,Kavya Joshi,individual,2021-03-30,3.3,Chennai
+290,Manoj Rao,individual,2019-09-24,,Hyderabad
+35,Ajay Singh,Individual,2023-11-23,3.8,Bengaluru
+73,Karthik Joshi,Indiv.,2020-10-05,3.6,Hyderabad
+301,Karthik Singh,Indiv.,2021-02-10,4.8,Chennai
+248,Star Bikes,Dealer,2021-10-16,3.8,Chennai
+140,Karthik Khan,Individual,2020-04-17,4.2,Bengaluru
+320,Sri Sai Wheels,Dealer,2019-09-16,3.7,Mumbai
+311,Metro Two Wheelers,Dealer,2020-02-20,3.1,Mumbai
+112,Kavya Nair,Individual,2023-01-14,3.4,Bengaluru
+274,Arun Nair,Individual,2022-06-06,3.3,Bengaluru
+13,Pooja Menon,Individual,2019-09-03,3.6,Delhi
+88,Meera Singh,individual,2021-07-13,5.0,Chennai
+165,Divya Nair,Individual,2018-08-09,2.7,Bengaluru
+293,Pooja Patel,Individual,2019-02-21,4.2,Pune
+97,Sanjay Khan,Individual,2022-02-13,4.7,Chennai
+230,Farah Khan,Individual,2018-06-11,,Pune
+42,Kavya Das,Individual,2021-02-25,3.6,Bengaluru
+64,Sri Sai Auto Hub,Dealer,2022-11-15,,Bengaluru
+280,Sneha Nair,Individual,2023-10-19,4.6,Bengaluru
+14,Imran Khan,INDIVIDUAL,2023-07-17,4.0,Chennai
+202,Lakshmi Rao,Individual,2022-11-11,2.7,Kolkata
+18,Sanjay Menon,Individual,2022-09-26,3.9,Delhi
+12,Manoj Sharma,Individual,2021-06-17,3.2,Pune
+201,Divya Sharma,INDIVIDUAL,2018-12-16,4.5,Chennai
+91,Sanjay Patel,INDIVIDUAL,2022-08-27,3.6,Bengaluru
+52,Pooja Das,Individual,2018-02-24,4.3,Bengaluru
+86,Pooja Joshi,Individual,2022-08-23,3.4,Hyderabad
+125,Anita Menon,individual,2023-06-26,4.7,Mumbai
+162,Sneha Gupta,Individual,2023-03-08,4.4,Delhi
+89,Ajay Iyer,individual,2021-01-23,99,Bengaluru
+189,Imran Patel,Individual,2019-09-03,4.0,Delhi
+314,Suresh Khan,Indiv.,2020-04-25,4.3,Hyderabad
+211,Star Two Wheelers,Dealer,2021-10-28,4.0,Chennai
+40,Sanjay Menon,Individual,2023-05-06,4.4,Delhi
+87,Vikram Gupta,Individual,2021-11-19,5.0,Mumbai
+182,Sneha Menon,Indiv.,2021-02-19,3.8,Mumbai
+205,Ravi Khan,Individual,2019-07-07,3.1,Mumbai
+117,City Automobiles,Dealer,2023-09-15,4.9,Pune
+146,Prime Bikes,dealer,2018-02-04,3.0,Bengaluru
+159,Royal Motors,Dealer,2020-08-12,,Mumbai
+271,Star Bikes,Dealer,2020-09-15,3.4,Delhi
+237,Speed Auto Hub,Dealer,2018-05-15,4.5,Hyderabad
+238,Karthik Iyer,Indiv.,2023-04-13,4.2,Mumbai
+219,Anita Gupta,individual,2020-07-02,3.9,Chennai
+260,Karthik Iyer,Individual,2021-07-01,4.9,Chennai
+171,New Era Bikes,DEALER,2022-07-05,4.1,Hyderabad
+126,Royal Two Wheelers,dealer,2023-09-11,4.7,Bengaluru
+273,Sneha Gupta,Individual,2023-03-05,4.6,Kolkata
+239,Lakshmi Iyer,Individual,2020-02-27,4.4,Delhi
+72,Farah Reddy,Individual,2018-01-21,,Mumbai
+100,RAHUL SHARMA,Indiv.,2023-07-11,3.5,Hyderabad
+288,SANJAY KHAN,individual,2021-04-26,3.3,Mumbai
+229,Ravi Joshi,individual,2021-09-25,4.2,Delhi
+263,Farah Iyer,individual,2019-03-24,4.6,Bengaluru
+82,Neha Patel,individual,2019-07-31,5.0,Mumbai
+309,Suresh Nair,INDIVIDUAL,2022-07-11,4.0,Kolkata
+96,Ravi Iyer,Individual,2020-08-21,2.8,Bengaluru
+134,Divya Singh,Indiv.,2020-05-24,4.8,Hyderabad
+256,Ravi Nair,Individual,2023-08-18,3.3,Mumbai
+142,MANOJ MENON,INDIVIDUAL,2018-06-20,4.6,Hyderabad
+316,Star Motors,DEALER,2022-10-07,3.8,Kolkata
+138,Sanjay Gupta,Indiv.,2021-02-07,3.8,Chennai
+101,Farah Menon,Individual,2018-05-25,4.6,Bengaluru
+255,Vikram Joshi,individual,2020-09-30,,Mumbai
+258,Divya Sharma,individual,2018-04-21,4.6,Bengaluru
+300,Imran Iyer,individual,2021-01-15,4.1,Bengaluru
+308,Vikram Das,Individual,2019-04-27,3.7,Chennai
+222,Imran Menon,Indiv.,2022-03-02,3.8,Pune
+302,Meera Joshi,Individual,2018-05-15,4.0,Pune
+9,Arun Rao,Individual,2021-01-31,3.7,Pune
+108,Ajay Rao,individual,2020-07-24,3.0,Bengaluru
+54,Divya Patel,INDIVIDUAL,2019-07-05,2.6,Delhi
+28,Rahul Das,individual,2020-09-22,3.9,Bengaluru
+291,Farah Reddy,INDIVIDUAL,2020-11-29,4.0,Pune
+61,Pooja Singh,Individual,2023-01-15,4.0,Bengaluru
+93,Anita Iyer,individual,2020-09-25,4.8,Pune
+33,Ravi Gupta,Individual,2023-07-29,4.2,Bengaluru
+306,Vikram Singh,Individual,2020-11-11,3.9,Chennai
+226,Meera Singh,Indiv.,2023-02-12,3.5,Delhi
+186,Priya Joshi,individual,2021-09-30,3.9,Mumbai
+136,Sanjay Singh,individual,2021-06-19,4.8,Bengaluru
+221,Sanjay Patel,Individual,2023-10-15,3.2,Hyderabad
+23,Manoj Iyer,INDIVIDUAL,2020-10-26,3.9,Bengaluru
+210,Neha Menon,INDIVIDUAL,2021-09-28,4.8,Kolkata
+63,Lakshmi Gupta,Individual,2021-12-05,3.4,Delhi
+318,Ajay Singh,Indiv.,2019-06-25,4.5,Chennai
+228,Sanjay Iyer,INDIVIDUAL,2019-05-21,4.6,Mumbai
+216,Lakshmi Auto Hub,Dealer,2018-09-17,3.9,Bengaluru
+281,Pooja Reddy,INDIVIDUAL,2021-04-03,4.4,Delhi
+192,Ajay Sharma,Individual,2020-07-01,3.7,Delhi
+19,New Era Automobiles,dealer,2020-12-26,4.6,Kolkata
+287,Sneha Gupta,INDIVIDUAL,2023-07-25,4.3,Pune
+53,Lakshmi Khan,Individual,2021-09-28,4.1,Pune
+276,Divya Khan,individual,2021-05-14,3.9,Bengaluru
+174,Neha Rao,INDIVIDUAL,2023-10-06,3.8,Chennai
+36,Sanjay Gupta,Individual,2023-07-03,4.6,Hyderabad
+194,Karthik Gupta,Individual,2019-09-22,4.1,Bengaluru
+179,Kavya Khan,Individual,2019-07-14,4.2,Bengaluru
+168,Sri Sai Two Wheelers,Dealer,2023-12-20,3.9,Delhi
+227,Priya Khan,Individual,2023-10-10,3.8,Bengaluru
+121,Karthik Singh,Indiv.,2019-09-29,2.8,Chennai
+145,Anita Sharma,INDIVIDUAL,2018-08-10,4.7,Mumbai
+20,Prime Motors,Dealer,2018-10-10,4.8,Kolkata
+252,Star Wheels,dealer,2021-01-31,99,Kolkata
+45,New Era Automobiles,Dealer,2021-11-30,3.9,Kolkata
+77,Ganesh Wheels,Dealer,2022-04-12,4.1,Mumbai
+209,Arun Menon,Individual,2021-07-05,4.8,Mumbai
+213,City Motors,Dealer,2019-06-28,4.1,Bengaluru
+217,Prime Bikes,Dealer,2019-11-06,3.0,Delhi
+289,Farah Menon,Individual,2023-01-21,4.6,Hyderabad
+10,New Era Motors,dealer,2019-05-04,4.9,Pune
+270,Anita Nair,Indiv.,2019-08-20,3.5,Mumbai
+282,New Era Two Wheelers,dealer,2021-11-01,,Chennai
+105,Divya Singh,Individual,2020-06-17,3.5,Mumbai
+288,Sanjay Khan,individual,2021-04-26,4.1,Mumbai
+92,New Era Two Wheelers,DEALER,2022-10-11,4.0,Pune
+183,Farah Gupta,individual,2018-06-04,2.4,Pune
+304,Lakshmi Rao,Indiv.,2020-12-22,4.2,Delhi
+173,Sneha Reddy,Indiv.,2019-08-14,3.9,Chennai
+233,Farah Nair,Indiv.,2022-09-27,2.7,Delhi
+37,Arun Rao,INDIVIDUAL,2018-02-11,4.0,Mumbai
+157,Sneha Patel,Indiv.,2022-11-09,4.7,Pune
+3,Sneha Khan,Individual,2022-01-20,4.3,Delhi
+243,Anita Reddy,Individual,2018-12-03,3.9,Mumbai
+49,Neha Das,individual,2019-01-24,3.5,Kolkata
+142,Manoj Menon,INDIVIDUAL,2018-06-20,4.7,Hyderabad
+224,Imran Sharma,Individual,2018-12-19,3.2,Bengaluru
+184,Suresh Das,Indiv.,2021-11-02,3.9,Mumbai
+295,Meera Iyer,Individual,2023-07-05,3.3,Pune
+161,Anita Menon,Individual,2022-05-24,3.7,Mumbai
+220,Sri Sai Automobiles,DEALER,2023-03-06,2.9,Hyderabad
+100,Rahul Sharma,Indiv.,2023-07-11,3.9,Hyderabad
+236,Pooja Menon,Individual,2023-01-15,4.2,Pune
+118,Anita Sharma,Individual,2022-05-06,4.8,Mumbai
+2,Sanjay Gupta,Indiv.,2022-11-10,3.8,Pune
+114,City Automobiles,DEALER,2022-08-01,4.4,Kolkata
+305,Lakshmi Bikes,Dealer,2020-01-26,3.0,Chennai
+175,Farah Nair,Indiv.,2020-06-16,3.0,Pune
+254,Sneha Reddy,Individual,2019-06-12,4.3,Hyderabad
+303,Prime Auto Hub,Dealer,2021-12-23,4.1,Pune
+185,Metro Auto Hub,Dealer,2020-02-28,3.5,Bengaluru
+166,Royal Auto Hub,Dealer,2023-08-25,4.1,Kolkata
+275,Rahul Nair,INDIVIDUAL,2023-11-25,3.6,Bengaluru
+193,Neha Nair,Individual,2018-08-07,,Kolkata
+1,New Era Auto Hub,Dealer,2018-03-09,3.8,Pune
+55,Arun Sharma,Individual,2021-01-13,3.1,Kolkata
+29,Ajay Gupta,INDIVIDUAL,2021-02-12,4.5,Bengaluru
+207,City Bikes,Dealer,2018-11-15,4.8,Kolkata
+50,Divya Gupta,INDIVIDUAL,2023-12-10,3.1,Bengaluru
+21,Neha Gupta,individual,2018-06-19,3.5,Pune
+294,Suresh Menon,individual,2022-12-12,4.3,Chennai
+177,Kavya Sharma,Indiv.,2018-06-29,3.6,Hyderabad
+34,Suresh Das,Individual,2023-07-10,3.8,Delhi
+172,Arun Patel,Individual,2022-10-30,3.4,Delhi
+8,Ganesh Bikes,Dealer,2018-05-19,4.8,Delhi
+119,STAR MOTORS,dealer,2023-07-23,3.2,Delhi
+107,Pooja Singh,individual,2021-11-11,4.4,Mumbai
+98,Ravi Sharma,individual,2021-08-22,4.0,Hyderabad
+111,Karthik Das,individual,2020-12-10,4.7,Hyderabad
+70,Pooja Reddy,INDIVIDUAL,2020-05-13,4.2,Bengaluru
+130,Divya Iyer,Indiv.,2019-10-16,4.8,Hyderabad
+259,Ajay Menon,individual,2019-04-01,4.9,Bengaluru
+151,Suresh Gupta,Individual,2018-08-13,3.9,Delhi
+27,Ganesh Two Wheelers,Dealer,2022-12-13,,Delhi
+94,Ajay Patel,Indiv.,2023-02-01,3.3,Chennai
+149,City Motors,dealer,2020-10-06,4.2,Bengaluru
+120,Manoj Menon,Individual,2022-04-03,5.0,Delhi
+139,Suresh Reddy,Indiv.,2020-08-28,4.3,Mumbai
+170,Arun Sharma,Individual,2022-07-11,3.6,Bengaluru
+203,Royal Auto Hub,Dealer,2019-11-10,3.4,Kolkata
+148,Ajay Gupta,individual,2023-07-08,4.5,Chennai
+278,Speed Wheels,dealer,2022-08-06,3.8,Delhi
+257,Neha Patel,Individual,2021-02-17,3.8,Delhi
+132,Suresh Singh,Individual,2019-07-03,3.6,Bengaluru
+250,Speed Motors,Dealer,2023-09-20,3.0,Kolkata
+153,Karthik Rao,Indiv.,2023-09-03,4.5,Bengaluru
